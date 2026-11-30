@@ -1,6 +1,6 @@
 # Sihle Dladla — Personal Portfolio
 
-> Full Stack Developer | ICT Applications Development Student @ UMP  
+> Full Stack Developer | Advanced Diploma Holder, ICT Applications Development @ UMP  
 > AWS · Azure · React · Python · Java · Docker  
 
 🌐 **Live** https://allabout-me.vercel.app/

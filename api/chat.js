@@ -28,10 +28,10 @@ const BRAIN = {
     religion: "Born-again Christian",
     personalityType: "Ambivert — values personal space deeply",
     selfDescription: ["Ambitious", "Problem solver", "Reality creator"],
-    role: "ICT Applications Development Student & Aspiring Tech Engineer",
+    role: "Advanced Diploma Holder (ICT Applications Development) & Tech Engineer",
     focus: ["Cybersecurity", "Cloud Computing", "Backend Development", "AI / Machine Learning", "DevOps & CI/CD"],
     summary:
-      "Final-year Advanced Diploma student at the University of Mpumalanga with 20+ industry certifications, a deep project portfolio spanning cybersecurity, cloud, and full-stack development, and hands-on volunteer experience in healthcare and electoral systems. Actively seeking a junior cybersecurity, cloud, or software development role."
+      "Advanced Diploma in ICT (Applications Development) holder from the University of Mpumalanga with 20+ industry certifications, a deep project portfolio spanning cybersecurity, cloud, and full-stack development, and hands-on volunteer experience in healthcare and electoral systems. Actively seeking a junior cybersecurity, cloud, or software development role."
   },
 
   // ── FAMILY & RELATIONSHIPS ────────────────────────────────────
@@ -62,7 +62,7 @@ const BRAIN = {
       }
     },
     diploma: "Diploma in ICT (Application Development) — 74.8% average",
-    current: "Advanced Diploma in ICT (Applications Development) — University of Mpumalanga, Mbombela Campus, Final Year",
+    current: "Advanced Diploma in ICT (Applications Development) — University of Mpumalanga, Mbombela Campus (Completed)",
     finalYearProject: "Student Card Management System — 75% (Distinction)",
     favouriteModules: [
       "Application Development",
@@ -537,7 +537,7 @@ function getConversationalReply(message) {
   }
 
   if (/^(sihle|who is sihle|tell me about sihle)\b/.test(normalized)) {
-    return "Sihle Dladla is an ICT Applications Development graduate and Advanced Diploma student focused on software development, cloud, cybersecurity, and AI-driven systems."
+    return "Sihle Dladla is an Advanced Diploma holder in ICT Applications Development, focused on software development, cloud, cybersecurity, and AI-driven systems."
   }
 
   if (/\b(where does|where is|location|live|stay|based)\b/.test(normalized) && /\bsihle\b|he\b/.test(normalized)) {
@@ -571,7 +571,7 @@ function getServiceFallback(message) {
   }
 
   if (/\bsihle\b|\bwho is he\b/.test(normalized)) {
-    return "Sihle Dladla is an ICT Applications Development graduate and Advanced Diploma student focused on software development, cloud, cybersecurity, and AI-driven systems."
+    return "Sihle Dladla is an Advanced Diploma holder in ICT Applications Development, focused on software development, cloud, cybersecurity, and AI-driven systems."
   }
 
   if (/^h{2,}$/i.test(normalized)) {
