@@ -36,13 +36,6 @@ const ABOUT_COPY = [
   "Today I'm focused on cloud technologies, AI/Machine Learning, and securing emerging systems, and I'm ready to bring that to a team as a developer who delivers real impact.",
 ]
 
-const ABOUT_FOCUS = [
-  {Icon:Code2,  title:'Software Development', sub:'Full-stack web apps with React, Node & Java', c:'#a78bfa'},
-  {Icon:Cloud,  title:'Cloud',                sub:'AWS & Azure infrastructure',                 c:'#38bdf8'},
-  {Icon:Shield, title:'Cybersecurity',        sub:'Cisco-trained in defence & ethical hacking', c:'#34d399'},
-  {Icon:Cpu,    title:'AI & Machine Learning',sub:'Applied AI and intelligent systems',         c:'#f472b6'},
-]
-
 const TIMELINE = {
   meta: {
     name: "Sihle Dladla",
@@ -583,60 +576,6 @@ body{background:${BG};color:#e2e8f0;overflow-x:hidden;font-family:'DM Sans',sans
 @media(max-width:820px){.contact-grid{grid-template-columns:1fr}}
 @media(max-width:480px){.contact-row{grid-template-columns:1fr}.lg-form{padding:20px 16px 16px}.lg-status{border-radius:16px}}
 @media(prefers-reduced-motion:reduce){.lg-live,.lg-done{animation:none}}
-/* ── About: liquid glass ── */
-.about-grid{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:20px;align-items:stretch;margin-bottom:20px}
-.about-card{height:100%;padding:30px 26px 26px;display:flex;flex-direction:column;align-items:flex-start;border-radius:24px}
-.about-mono{position:relative;width:84px;height:84px;border-radius:26px;margin-bottom:18px;display:flex;align-items:center;justify-content:center;
-  background:linear-gradient(140deg,rgba(167,139,250,.5),rgba(124,58,237,.3) 55%,rgba(6,182,212,.3));
-  border:1px solid rgba(221,214,254,.45);box-shadow:inset 1px 1px 1px rgba(255,255,255,.5),0 12px 34px rgba(124,58,237,.4)}
-.about-mono::after{content:'';position:absolute;inset:-7px;border-radius:31px;border:1px dashed rgba(196,181,253,.35);animation:monoSpin 18s linear infinite}
-@keyframes monoSpin{to{transform:rotate(360deg)}}
-.about-mono span{font-family:'Syne',sans-serif;font-weight:800;font-size:30px;color:#fff;letter-spacing:-.02em}
-.about-cred{width:100%;display:flex;gap:13px;align-items:center;padding:14px 15px;border-radius:16px;margin-bottom:18px;
-  background:linear-gradient(140deg,rgba(245,158,11,.16),rgba(245,158,11,.04));border:1px solid rgba(251,191,36,.35);
-  box-shadow:inset 1px 1px 0 rgba(255,255,255,.18)}
-.about-cred-ic{width:42px;height:42px;border-radius:12px;flex-shrink:0;display:flex;align-items:center;justify-content:center;color:#fbbf24;
-  background:rgba(245,158,11,.16);border:1px solid rgba(251,191,36,.4)}
-.about-cred-k{display:block;font-family:'Syne',sans-serif;font-weight:800;font-size:14.5px;color:#fde68a}
-.about-cred-v{display:block;font-size:13px;color:rgba(255,255,255,.85);margin-top:2px}
-.about-cred-s{display:block;font-size:11.5px;color:rgba(255,255,255,.45);margin-top:1px}
-.about-facts{list-style:none;display:flex;flex-direction:column;gap:10px;margin:0 0 22px;padding:0;font-size:13px;color:rgba(255,255,255,.62)}
-.about-facts li{display:flex;align-items:center;gap:10px}
-.about-facts li svg{color:#a78bfa;flex-shrink:0}
-.about-facts .lg-live{margin:0 3px}
-.about-pills{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:24px}
-.about-pills span{font-size:12px;padding:5px 12px;border-radius:100px;color:rgba(255,255,255,.75);background:rgba(255,255,255,.05);
-  border:1px solid rgba(255,255,255,.12);box-shadow:inset 1px 1px 0 rgba(255,255,255,.1);transition:all .25s}
-.about-pills span:hover{color:#fff;border-color:rgba(196,181,253,.45);background:rgba(124,58,237,.18);transform:translateY(-1px)}
-.about-actions{margin-top:auto;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.about-actions .lg-send{padding:12px 14px;font-size:13.5px;white-space:nowrap}
-@media(max-width:420px){.about-actions{grid-template-columns:1fr}}
-.about-main{display:flex;flex-direction:column;gap:16px;min-width:0}
-.about-copy{padding:28px 30px;border-radius:24px}
-.about-copy p{font-size:15.5px;color:rgba(255,255,255,.68);line-height:1.85;font-weight:300;margin:0 0 1.1em}
-.about-copy p:last-child{margin-bottom:0}
-.about-copy p.about-lead{font-size:17.5px;color:rgba(255,255,255,.92);font-weight:400;line-height:1.7}
-.about-focus{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.about-tile{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:18px}
-.about-tile-ic{width:40px;height:40px;border-radius:12px;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;color:var(--c);
-  background:color-mix(in srgb,var(--c) 15%,transparent);border:1px solid color-mix(in srgb,var(--c) 38%,transparent);
-  box-shadow:inset 1px 1px 0 rgba(255,255,255,.18);transition:transform .4s cubic-bezier(.34,1.45,.5,1)}
-.about-tile:hover .about-tile-ic,.about-stat:hover .about-tile-ic{transform:scale(1.12) rotate(-6deg)}
-.about-tile-t{display:block;font-family:'Syne',sans-serif;font-weight:700;font-size:14px;color:#fff}
-.about-tile-s{display:block;font-size:12px;color:rgba(255,255,255,.48);margin-top:2px;line-height:1.4}
-.about-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.about-stat{width:100%;display:flex;flex-direction:column;align-items:stretch;text-align:left;padding:20px 20px 18px;border-radius:20px;cursor:pointer;
-  font-family:inherit;color:inherit}
-.about-stat-l{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:4px}
-.about-stat-s{font-size:12.5px;color:rgba(255,255,255,.32)}
-.about-stat-cta{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:12px;font-weight:600;color:var(--c);
-  opacity:.65;transition:opacity .3s,gap .3s}
-.about-stat:hover .about-stat-cta,.about-stat:focus-visible .about-stat-cta{opacity:1;gap:10px}
-.about-stat:focus-visible{outline:2px solid rgba(196,181,253,.8);outline-offset:2px}
-@media(max-width:960px){.about-grid{grid-template-columns:1fr}.about-stats{grid-template-columns:repeat(2,1fr)!important}}
-@media(max-width:520px){.about-focus{grid-template-columns:1fr}.about-copy{padding:22px 18px}.about-card{padding:24px 18px 20px}
-  .about-copy p.about-lead{font-size:16px}.about-stats{gap:10px!important}.about-stat{padding:16px 14px}}
-@media(prefers-reduced-motion:reduce){.about-mono::after{animation:none}}
 @keyframes panelIn{from{opacity:0;transform:translateY(16px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
 .tab-panel{animation:panelIn .55s cubic-bezier(.22,1,.36,1) both}
 @keyframes ticIn{from{opacity:0;transform:translateY(16px) scale(.94)}to{opacity:1;transform:none}}
@@ -2498,110 +2437,69 @@ export default function Portfolio(){
       </section>
 
       {/* ═══ ABOUT ═════════════════════════════════════════════ */}
-      <section id="about" style={{position:'relative',minHeight:'100vh',padding:'110px 5vw 80px',
-        display:'flex',alignItems:'center',justifyContent:'center',zIndex:1}}>
-        <div style={{maxWidth:1100,width:'100%'}}>
+<section id="about" style={{position:'relative',minHeight:'100vh',padding:'110px 5vw 80px',
+  display:'flex',alignItems:'center',justifyContent:'center',zIndex:1}}>
+  <div style={{maxWidth:840,width:'100%',textAlign:'center'}}>
 
-          <div style={{textAlign:'center',marginBottom:44}}>
-            <div className="reveal d1" style={{display:'inline-flex',alignItems:'center',gap:8,
-              background:'rgba(124,58,237,.1)',border:`1px solid rgba(124,58,237,.2)`,
-              borderRadius:100,padding:'5px 14px',marginBottom:20}}>
-              <User size={13} color={PURPLE}/>
-              <span style={{fontSize:12,color:PURPLE}}>About Me</span>
-            </div>
-            <h2 className="reveal d2" style={{...H,fontSize:'clamp(34px,4vw,54px)'}}>
-              About <span style={{color:PURPLE}}>Me</span>
-            </h2>
+    <div className="reveal d1" style={{display:'inline-flex',alignItems:'center',gap:8,
+      background:'rgba(124,58,237,.1)',border:`1px solid rgba(124,58,237,.2)`,
+      borderRadius:100,padding:'5px 14px',marginBottom:20}}>
+      <User size={13} color={PURPLE}/>
+      <span style={{fontSize:12,color:PURPLE}}>About Me</span>
+    </div>
+
+    <h2 className="reveal d2" style={{...H,fontSize:'clamp(34px,4vw,54px)',marginBottom:28}}>
+      About <span style={{color:PURPLE}}>Me</span>
+    </h2>
+
+    <div className="reveal d3" style={{maxWidth:760,margin:'0 auto 36px',textAlign:'left'}}>
+      {ABOUT_COPY.map((para, i) => (
+        <p key={i} style={{
+          fontSize:16,
+          color:'rgba(255,255,255,.7)',
+          lineHeight:1.9,
+          fontWeight:300,
+          margin:0,
+          marginBottom: i < ABOUT_COPY.length - 1 ? '1.4em' : 0,
+        }}>
+          {para}
+        </p>
+      ))}
+    </div>
+
+    <div className="reveal d4" style={{display:'flex',gap:14,justifyContent:'center',marginBottom:60,flexWrap:'wrap'}}>
+      <a href="https://drive.google.com/file/d/1sQxwJchBAGskAiOTdWV50guX8s4il47C/view?usp=sharing"
+        target="_blank" rel="noreferrer" style={{textDecoration:'none'}}>
+        <StarBtn color={PURPLE} style={{padding:'12px 26px'}}><Download size={14}/>Download CV</StarBtn>
+      </a>
+      <StarOutlineBtn onClick={()=>scrollTo('portfolio')} style={{padding:'12px 26px'}}>
+        <Code2 size={14}/>View Projects
+      </StarOutlineBtn>
+    </div>
+
+    {/* Stats grid */}
+    <div className="stats-grid" style={{display:'grid',gridTemplateColumns:'repeat(3,1fr)',gap:16}}>
+      {[
+        {icon:<Code2 size={20} color={PURPLE}/>,n:'3+',label:'PROJECTS BUILT',sub:'Web · Security · Emergency',cls:'reveal-left d4'},
+        {icon:<Award size={20} color={TEAL}/>,n:'5+',label:'CERTIFICATIONS',sub:'AWS · Azure · Cisco · Google',cls:'reveal d5'},
+        {icon:<Globe size={20} color={PINK}/>,n:'3',label:'YEARS EXPERIENCE',sub:'Continuously growing',cls:'reveal-right d4'},
+      ].map((s,i)=>(
+        <div key={i} onClick={()=>scrollTo('portfolio')} className={`stc ${s.cls}`}
+          style={{background:'rgba(255,255,255,.025)',border:`1px solid ${BORDER}`,borderRadius:14,
+            padding:'24px 20px',textAlign:'left',position:'relative',backdropFilter:'blur(12px)',cursor:'pointer'}}>
+          <div style={{display:'flex',alignItems:'center',justifyContent:'space-between',marginBottom:16}}>
+            <div style={{background:'rgba(255,255,255,.04)',borderRadius:8,padding:10}}>{s.icon}</div>
+            <span style={{...H,fontSize:28}}>{s.n}</span>
           </div>
-
-          <div className="about-grid">
-            {/* profile card */}
-            <div className="reveal-left d3">
-              <aside className="lgx about-card" data-tilt="5" onPointerMove={glassMove} onPointerLeave={glassLeave}>
-                <div className="about-mono" aria-hidden="true"><span>SD</span></div>
-                <h3 style={{...H,fontSize:24,marginBottom:4}}>{ME.name}</h3>
-                <p style={{fontSize:13.5,color:'#c4b5fd',fontWeight:500,marginBottom:20}}>{ME.title}</p>
-
-                <div className="about-cred">
-                  <span className="about-cred-ic"><GraduationCap size={20}/></span>
-                  <span style={{minWidth:0}}>
-                    <span className="about-cred-k">Advanced Diploma Holder</span>
-                    <span className="about-cred-v">ICT (Applications Development)</span>
-                    <span className="about-cred-s">University of Mpumalanga</span>
-                  </span>
-                </div>
-
-                <ul className="about-facts">
-                  <li><i className="lg-live"/>{ME.status}</li>
-                  <li><MapPin size={14}/>{ME.location}</li>
-                  <li><Award size={14}/>{CERTS.length} industry certifications</li>
-                </ul>
-
-                <p className="about-stat-l" style={{marginBottom:10}}>Core stack</p>
-                <div className="about-pills">
-                  {ME.pills.map(p=><span key={p}>{p}</span>)}
-                </div>
-
-                <div className="about-actions">
-                  <a href="https://drive.google.com/file/d/1sQxwJchBAGskAiOTdWV50guX8s4il47C/view?usp=sharing"
-                    target="_blank" rel="noreferrer" className="lg-send ready" style={{textDecoration:'none'}}>
-                    <Download size={15}/>Download CV
-                  </a>
-                  <button type="button" className="lg-send" onClick={()=>{setTab('projects');scrollTo('portfolio')}}>
-                    <Code2 size={15}/>View Projects
-                  </button>
-                </div>
-              </aside>
-            </div>
-
-            {/* story + focus */}
-            <div className="reveal-right d3 about-main">
-              <div className="lgx about-copy" data-tilt="0" onPointerMove={glassMove} onPointerLeave={glassLeave}>
-                {ABOUT_COPY.map((para,i)=>(
-                  <p key={i} className={i===0?'about-lead':''}>{para}</p>
-                ))}
-              </div>
-
-              <div className="about-focus">
-                {ABOUT_FOCUS.map(({Icon,title,sub,c})=>(
-                  <div key={title} className="lgx about-tile" data-tilt="10" style={{'--c':c}}
-                    onPointerMove={glassMove} onPointerLeave={glassLeave}>
-                    <span className="about-tile-ic"><Icon size={18}/></span>
-                    <span style={{minWidth:0}}>
-                      <span className="about-tile-t">{title}</span>
-                      <span className="about-tile-s">{sub}</span>
-                    </span>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-
-          {/* stats */}
-          <div className="about-stats">
-            {[
-              {Icon:Code2,         c:PURPLE, n:`${PROJECTS.length}+`, label:'Projects built',     sub:'Web · Security · Emergency', go:()=>{setTab('projects');scrollTo('portfolio')}, cta:'See projects'},
-              {Icon:Award,         c:TEAL,   n:`${CERTS.length}`,     label:'Certifications',     sub:'Azure · AWS · Google · Cisco', go:()=>{setTab('certs');scrollTo('portfolio')}, cta:'See certificates'},
-              {Icon:GraduationCap, c:'#f59e0b', n:'2',                label:'Qualifications',     sub:'Diploma · Advanced Diploma', go:()=>scrollTo('timeline'), cta:'See journey'},
-              {Icon:Globe,         c:PINK,   n:'3',                   label:'Years experience',   sub:'Continuously growing', go:()=>scrollTo('timeline'), cta:'See journey'},
-            ].map((s,i)=>(
-              <div key={s.label} className={`reveal d${i+3}`}>
-                <button type="button" onClick={s.go} className="lgx about-stat" data-tilt="8" style={{'--c':s.c}}
-                  onPointerMove={glassMove} onPointerLeave={glassLeave} aria-label={`${s.n} ${s.label}: ${s.cta}`}>
-                  <span style={{display:'flex',alignItems:'center',justifyContent:'space-between',marginBottom:14}}>
-                    <span className="about-tile-ic"><s.Icon size={18}/></span>
-                    <span style={{...H,fontSize:30}}>{s.n}</span>
-                  </span>
-                  <span className="about-stat-l">{s.label}</span>
-                  <span className="about-stat-s">{s.sub}</span>
-                  <span className="about-stat-cta">{s.cta} <ArrowRight size={13}/></span>
-                </button>
-              </div>
-            ))}
-          </div>
-
+          <p style={{fontSize:11,letterSpacing:'.08em',color:'rgba(255,255,255,.4)',marginBottom:4}}>{s.label}</p>
+          <p style={{fontSize:12.5,color:'rgba(255,255,255,.26)'}}>{s.sub}</p>
+          <span style={{position:'absolute',bottom:18,right:18,color:'rgba(255,255,255,.18)',fontSize:16}}>↗</span>
         </div>
-      </section>
+      ))}
+    </div>
+
+  </div>  {/* ← closes maxWidth:840 wrapper */}
+</section>
 
       <MTimelineSection/>
 
